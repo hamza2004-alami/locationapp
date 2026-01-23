@@ -16,7 +16,7 @@ export default function LoginPage() {
 
   return (
     <div className="container mt-5">
-      <h2 className="text-center mb-4">Connexion</h2>
+      <h2 className="text-center mb-4">Authentification</h2>
       <form className="mx-auto" style={{ maxWidth: "400px" }}>
         <div className="mb-3">
           <label className="form-label">Numéro type</label>
